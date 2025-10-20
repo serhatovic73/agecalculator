@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-violet-50">
+    <!-- Background color transitions -->
+    <div class="relative w-full min-h-screen">
+        <div class="absolute inset-0">
+            <div class="bg-violet-50 w-full h-[100px]"></div>
+            <div class="bg-violet-100 w-full h-[100px]"></div>
+            <div class="bg-violet-200 w-full h-[100px]"></div>
+            <div class="bg-violet-300 w-full h-[100px]"></div>
+            <div class="bg-violet-400 w-full h-[100px]"></div>
+            <div class="bg-violet-500 w-full h-[100px]"></div>
+            <div class="bg-violet-600 w-full h-[100px]"></div>
+            <div class="bg-violet-700 w-full h-[100px]"></div>
+            <div class="bg-violet-800 w-full h-[100px]"></div>
+            <div class="bg-violet-900 w-full h-[100px]"></div>
+            <div class="bg-violet-950 w-full h-[100px]"></div>
+        </div>
+
+        <!-- Center card -->
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="bg-violet-900/90 p-10 rounded-2xl shadow-2xl text-center transform rotate-y-6 rotate-z-3">
+                <h2 class="text-violet-300 text-5xl font-bold mb-8">
+                    Age Calculator
+                </h2>
+
+                <div class="space-y-5">
+                    <label for="birthyear" class="text-violet-300 text-xl block">Enter your birth year:</label>
+
+                    <input id="birthyear" type="text" name="age" placeholder="e.g., 1990"
+                        class="text-violet-300 bg-gray-800 py-2 px-3 rounded w-full max-w-xs mx-auto block placeholder:text-violet-400 placeholder-opacity-50 focus:outline-none focus:ring-2 focus:ring-violet-500" />
+
+                    <button
+                        class="bg-violet-500 hover:bg-violet-600 active:bg-violet-700 focus:outline-none focus:ring-2 focus:ring-violet-400 text-white font-bold py-2 px-6 rounded-lg">
+                        Calculate
+                    </button>
+                    <div class="text-violet-200" id="result"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
